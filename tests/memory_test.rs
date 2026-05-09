@@ -105,12 +105,6 @@ fn test_filter_memory_usage() {
     let mut peak_memory = 0usize;
     let mut samples = 0usize;
     
-    while let Ok(Some(status)) = child.try_wait() {
-        if status.success() {
-            break;
-        }
-    }
-    
     loop {
         match child.try_wait() {
             Ok(Some(status)) => {
@@ -125,11 +119,11 @@ fn test_filter_memory_usage() {
                         peak_memory = memory_mb;
                     }
                     samples += 1;
-                    if samples % 10 == 0 {
+                    if samples % 50 == 0 {
                         println!("  Current memory: {} MB, Peak: {} MB", memory_mb, peak_memory);
                     }
                 }
-                thread::sleep(Duration::from_millis(100));
+                thread::sleep(Duration::from_millis(50));
             }
             Err(e) => {
                 panic!("Error waiting for process: {}", e);
