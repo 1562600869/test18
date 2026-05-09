@@ -1,0 +1,14 @@
+/Users/wangzhengnan/work/project/zqzl/test18/target/release/deps/serde-3a76da7762c0a9d9.d: /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/wangzhengnan/work/project/zqzl/test18/target/release/build/serde-f474d4e75769aa60/out/private.rs
+
+/Users/wangzhengnan/work/project/zqzl/test18/target/release/deps/libserde-3a76da7762c0a9d9.rlib: /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/wangzhengnan/work/project/zqzl/test18/target/release/build/serde-f474d4e75769aa60/out/private.rs
+
+/Users/wangzhengnan/work/project/zqzl/test18/target/release/deps/libserde-3a76da7762c0a9d9.rmeta: /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/wangzhengnan/work/project/zqzl/test18/target/release/build/serde-f474d4e75769aa60/out/private.rs
+
+/Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/wangzhengnan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/wangzhengnan/work/project/zqzl/test18/target/release/build/serde-f474d4e75769aa60/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/wangzhengnan/work/project/zqzl/test18/target/release/build/serde-f474d4e75769aa60/out
